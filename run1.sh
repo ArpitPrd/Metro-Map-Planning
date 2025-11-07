@@ -1,13 +1,5 @@
 #!/bin/bash
 
-# This script runs the SAT encoder.
-# It takes a single argument, the basename of the test case.
-# Usage: ./run1.sh <basename>
-# Example: ./run1.sh test
-#   - Reads: test.city
-#   - Produces: test.satinput
-
-# Exit immediately if a command exits with a non-zero status.
 set -e
 
 # --- Argument Check ---

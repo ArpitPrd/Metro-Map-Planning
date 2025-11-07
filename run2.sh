@@ -1,13 +1,5 @@
 #!/bin/bash
 
-# This script runs the SAT decoder.
-# It takes a single argument, the basename of the test case.
-# Usage: ./run2.sh <basename>
-# Example: ./run2.sh test
-#   - Reads: test.city, test.satoutput
-#   - Produces: test.metromap
-
-# Exit immediately if a command exits with a non-zero status.
 set -e
 
 # --- Argument Check ---
